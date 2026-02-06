@@ -1,0 +1,8 @@
+document.querySelector(".cta").addEventListener("click", () => {
+  alert("Welcome to Nova 🚀");
+});
+
+document.querySelector(".contact-form").addEventListener("submit", (e) => {
+  e.preventDefault();
+  alert("Message sent successfully 💌");
+});

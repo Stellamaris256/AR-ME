@@ -1,0 +1,149 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Segoe UI',sans-serif;
+}
+
+body{
+  background:#f7f7fb;
+  color:#222;
+}
+
+/* HEADER */
+.header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:20px 10%;
+  background:white;
+}
+
+.logo{
+  font-size:1.8rem;
+}
+.logo span{
+  color:#7f5af0;
+}
+
+.header nav a{
+  margin-left:20px;
+  text-decoration:none;
+  color:#444;
+}
+
+/* HERO */
+.hero{
+  padding:120px 20px;
+  text-align:center;
+  background:linear-gradient(135deg,#7f5af0,#ff4ecd);
+  color:white;
+  animation:fade 1s ease;
+}
+
+.hero h2{
+  font-size:2.8rem;
+}
+.hero p{
+  margin:15px 0;
+}
+
+.cta{
+  margin-top:20px;
+  padding:14px 32px;
+  background:white;
+  color:#7f5af0;
+  border:none;
+  border-radius:30px;
+  font-weight:600;
+  cursor:pointer;
+}
+
+/* FEATURES */
+.features{
+  padding:80px 10%;
+  text-align:center;
+}
+
+.features h2 span{
+  color:#7f5af0;
+}
+
+.features-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:25px;
+  margin-top:40px;
+}
+
+.feature-card{
+  background:white;
+  padding:35px;
+  border-radius:20px;
+  box-shadow:0 15px 35px rgba(0,0,0,.08);
+  transition:.3s;
+}
+
+.feature-card:hover{
+  transform:translateY(-10px);
+}
+
+/* CONTACT */
+.contact{
+  padding:80px 10%;
+  background:white;
+  text-align:center;
+}
+
+.contact h2 span{
+  color:#ff4ecd;
+}
+
+.contact-form{
+  max-width:500px;
+  margin:30px auto;
+  display:flex;
+  flex-direction:column;
+}
+
+.contact-form input,
+.contact-form textarea{
+  margin-bottom:15px;
+  padding:12px;
+  border-radius:10px;
+  border:1px solid #ddd;
+}
+
+.contact-form button{
+  background:linear-gradient(135deg,#7f5af0,#ff4ecd);
+  border:none;
+  color:white;
+  padding:14px;
+  border-radius:25px;
+  cursor:pointer;
+}
+
+/* FOOTER */
+.footer{
+  padding:20px;
+  text-align:center;
+  background:#f1f1f6;
+}
+
+/* ANIMATION */
+@keyframes fade{
+  from{opacity:0; transform:translateY(30px);}
+  to{opacity:1; transform:translateY(0);}
+}
+
+/* MEDIA QUERY */
+@media(max-width:768px){
+  .features-grid{
+    grid-template-columns:1fr;
+  }
+
+  .header{
+    flex-direction:column;
+    gap:10px;
+  }
+}
